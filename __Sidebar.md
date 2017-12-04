@@ -1,1 +1,2 @@
-[Wiki Home](https://github.com/nedelec/cytosim/wiki)
+[Wiki Home](https://github.com/nedelec/cytosim/wiki)  
+[About Cytosim](https://github.com/nedelec/cytosim/wiki/About-cytosim)
