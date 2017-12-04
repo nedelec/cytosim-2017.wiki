@@ -1,0 +1,15 @@
+Cytosim is an overdamped Langevin simulator of cytoskeletal mechanics written in C++. It may be used by non-coding users through configuration files (usually *.cym). 
+
+### Getting started with Cytosim
+To install cytosim, please refer to [README.md](https://github.com/nedelec/cytosim/blob/master/README.md).  
+A great way to start is to use the [tutorials](https://github.com/nedelec/cytosim/tree/master/tutorials).   
+
+### Examples of configurations
+Many example of configuration files are available in the directory [cym](https://github.com/nedelec/cytosim/tree/master/cym).  
+
+### Some examples of works powered by Cytosim
+[Mitotic spindle organization](http://www.sciencedirect.com/science/article/pii/S0006349508705137)  
+[Dynamic organization of actin](http://www.sciencedirect.com/science/article/pii/S0960982216000543)  
+[Contraction of filament networks](http://msb.embopress.org/content/13/9/941)  
+[Centrosome centering](http://www.molbiolcell.org/content/27/18/2833.short)
+[Microtubules arrays in Yeast](http://www.sciencedirect.com/science/article/pii/S0092867407000487)
