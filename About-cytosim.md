@@ -13,3 +13,5 @@ Many example of configuration files are available in the directory [cym](https:/
 [Contraction of filament networks](http://msb.embopress.org/content/13/9/941)  
 [Centrosome centering](http://www.molbiolcell.org/content/27/18/2833.short)  
 [Microtubules arrays in Yeast](http://www.sciencedirect.com/science/article/pii/S0092867407000487)
+[Nuclear movements in fungi](http://www.molbiolcell.org/content/28/5/645.abstract)
+[Nuclear movements in C.elegans](http://www.cell.com/cell-reports/abstract/S2211-1247(16)30093-6)
