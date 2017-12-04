@@ -11,5 +11,5 @@ Many example of configuration files are available in the directory [cym](https:/
 [Mitotic spindle organization](http://www.sciencedirect.com/science/article/pii/S0006349508705137)  
 [Dynamic organization of actin](http://www.sciencedirect.com/science/article/pii/S0960982216000543)  
 [Contraction of filament networks](http://msb.embopress.org/content/13/9/941)  
-[Centrosome centering](http://www.molbiolcell.org/content/27/18/2833.short)
+[Centrosome centering](http://www.molbiolcell.org/content/27/18/2833.short)  
 [Microtubules arrays in Yeast](http://www.sciencedirect.com/science/article/pii/S0092867407000487)
