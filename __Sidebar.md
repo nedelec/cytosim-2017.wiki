@@ -1,1 +1,1 @@
-Page 1
+[Wiki Home](https://github.com/nedelec/cytosim/wiki)
