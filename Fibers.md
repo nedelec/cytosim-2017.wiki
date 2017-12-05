@@ -24,16 +24,16 @@ color : the color of the filament
 # Examples
 ### Microtubules of fixed length
 
-`set fiber microtubule`
-`{`
-    `binding_key = 1`
-    `rigidity = 20`
-    `segmentation = 0.5`
-    `confine = inside, 200`
-    `display = ( line_width=8 )`
+`set fiber microtubule`  
+`{`  
+    `binding_key = 1`  
+    `rigidity = 20`  
+    `segmentation = 0.5`  
+    `confine = inside, 200`  
+    `display = ( line_width=8 )`  
 `}`
 
-`new 3 fiber microtubule`
-`{`
-    `length = 3`
+`new 3 fiber microtubule`  
+`{`  
+    `length = 3`  
 `}`
