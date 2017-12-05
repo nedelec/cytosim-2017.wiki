@@ -27,6 +27,7 @@ color : the color of the filament
 `set fiber microtubule`  
 `{`  
     `binding_key = 1  
+
     rigidity = 20`  
     `segmentation = 0.5`  
     `confine = inside, 200`  
