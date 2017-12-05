@@ -5,7 +5,7 @@ Fibers are cytosim's representation of cytoskeletal filaments, i.e. actin and mi
 ## segmentation
 _segmentation_ (unit : length) is the length of segments making the filament. The shorter the segmentation, the more precise the simulation but the more time it takes.
 
-## Rigidity 
+## rigidity 
 _rigidity_ (unit : energy x length) is the rigidity of the filament. Typically 20 pN µm^2 for a microtubule.
 
 ## activity
@@ -15,3 +15,26 @@ _rigidity_ (unit : energy x length) is the rigidity of the filament. Typically 2
 *grow* : a simple growing filament  
 *tubule* : a (legacy) class of dynamic microtubules.  
 
+## display
+How the filament is displayed.
+
+*size* : the thickness of the line  
+color : the color of the filament
+
+#Examples
+## Microtubules of fixed length
+`
+set fiber microtubule
+{
+    binding_key = 1
+    rigidity = 20
+    segmentation = 0.5
+    confine = inside, 200
+    display = ( line_width=8 )
+}
+
+new 3 fiber microtubule
+{
+    length = 3
+}
+`
