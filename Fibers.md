@@ -21,8 +21,8 @@ How the filament is displayed.
 *size* : the thickness of the line  
 color : the color of the filament
 
-#Examples
-## Microtubules of fixed length
+# Examples
+### Microtubules of fixed length
 `
 set fiber microtubule
 {
