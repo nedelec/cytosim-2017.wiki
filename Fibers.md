@@ -24,7 +24,8 @@ color : the color of the filament
 # Examples
 ### Microtubules of fixed length
 
-```set fiber microtubule
+```
+set fiber microtubule
 {
     binding_key = 1  
     rigidity = 20  
